@@ -1,0 +1,165 @@
+# Stock Market Data Analyzer (C Project)
+
+## Overview
+
+This project is a modular C program that analyzes historical stock price data from major S&P 500 companies. The program reads stock data from a text file, stores it in a **linked list**, and performs various analytical operations such as calculating average, maximum, and minimum prices for a given stock symbol.
+
+The project is designed to demonstrate core **Data Structures and C Programming** concepts, with an emphasis on:
+
+* Linked lists
+* Modular program design
+* Dynamic memory management
+* File input/output
+
+---
+
+## Learning Objectives
+
+By completing this project, the following skills are demonstrated:
+
+* Implementing and traversing singly linked lists
+* Designing clean program modules using `.h` and `.c` files
+* Using structs to model real-world data
+* Reading and parsing CSV-style text files
+* Safely allocating and freeing dynamic memory
+
+---
+
+## Project Structure
+
+```
+stock_analyzer/
+│
+├── main.c         // Program entry point and user interface
+├── stock.h        // Definition of Stock structure
+├── stock.c        // (Optional) Stock-related helper functions
+├── list.h         // Linked list structure and function prototypes
+├── list.c         // Linked list implementation
+├── analysis.h     // Stock analysis function prototypes
+├── analysis.c     // Stock analysis implementations
+└── stocks.txt     // Input data file (CSV format)
+```
+
+---
+
+## Data Format
+
+The program reads data from `stocks.txt`, where each line represents one stock price entry.
+
+**Format:**
+
+```
+SYMBOL,COMPANY,DATE,PRICE
+```
+
+**Example:**
+
+```
+AAPL,Apple Inc,2025-01-02,185.32
+```
+
+---
+
+## Data Structures
+
+### Stock Structure
+
+```c
+typedef struct {
+    char symbol[10];
+    char company[40];
+    char date[11];
+    double price;
+} Stock;
+```
+
+### Linked List Node
+
+```c
+typedef struct Node {
+    Stock data;
+    struct Node *next;
+} Node;
+```
+
+All stock records are stored dynamically in a singly linked list.
+
+---
+
+## Program Features
+
+* Load stock records from a text file into a linked list
+* Print all stock records
+* Calculate the **average price** of a selected stock
+* Find the **highest and lowest prices** of a selected stock
+* Interactive menu-driven interface
+* Proper cleanup of all dynamically allocated memory
+
+---
+
+## User Menu
+
+When the program runs, the following menu is displayed:
+
+```
+Stock Analyzer Menu
+-------------------
+1. Print all stock records
+2. Show average price for a stock
+3. Show highest and lowest price for a stock
+4. Exit
+```
+
+The user selects an option and enters a stock symbol when prompted.
+
+---
+
+## Compilation and Execution
+
+To compile the program, use:
+
+```
+gcc main.c list.c analysis.c -o stock_analyzer
+```
+
+To run the program:
+
+```
+./stock_analyzer
+```
+
+Ensure that `stocks.txt` is located in the same directory as the executable.
+
+---
+
+## Memory Management
+
+* Each stock record is stored in dynamically allocated memory using `malloc`
+* All nodes in the linked list are freed before program termination
+* No memory leaks occur when the program exits correctly
+
+---
+
+## Limitations
+
+* The linked list is unsorted
+* Data is read sequentially from the input file
+* Error handling is minimal and assumes valid input formatting
+
+---
+
+## Possible Extensions
+
+The following features could be added to extend the project:
+
+* Sorting the linked list by price or date
+* Calculating daily returns
+* Removing records for a given stock symbol
+* Adding volume, open, high, and low prices
+* Writing analysis results to an output file
+
+---
+
+## Conclusion
+
+This project demonstrates a clear understanding of linked lists, modular programming, and file processing in C. It models real-world financial data while reinforcing foundational data structures concepts in a clean, well-organized design.

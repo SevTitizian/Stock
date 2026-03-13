@@ -1,0 +1,39 @@
+AAPL,Apple Inc,2025-01-02,185.32
+AAPL,Apple Inc,2025-01-03,187.10
+AAPL,Apple Inc,2025-01-04,183.45
+
+MSFT,Microsoft Corp,2025-01-02,412.85
+MSFT,Microsoft Corp,2025-01-03,415.20
+MSFT,Microsoft Corp,2025-01-04,409.75
+
+GOOGL,Alphabet Inc,2025-01-02,141.22
+GOOGL,Alphabet Inc,2025-01-03,142.90
+GOOGL,Alphabet Inc,2025-01-04,140.10
+
+AMZN,Amazon.com Inc,2025-01-02,153.45
+AMZN,Amazon.com Inc,2025-01-03,155.80
+AMZN,Amazon.com Inc,2025-01-04,152.30
+
+NVDA,NVIDIA Corp,2025-01-02,492.10
+NVDA,NVIDIA Corp,2025-01-03,505.75
+NVDA,NVIDIA Corp,2025-01-04,498.60
+
+META,Meta Platforms Inc,2025-01-02,353.40
+META,Meta Platforms Inc,2025-01-03,357.90
+META,Meta Platforms Inc,2025-01-04,351.25
+
+TSLA,Tesla Inc,2025-01-02,248.85
+TSLA,Tesla Inc,2025-01-03,252.40
+TSLA,Tesla Inc,2025-01-04,246.10
+
+BRK-B,Berkshire Hathaway,2025-01-02,356.22
+BRK-B,Berkshire Hathaway,2025-01-03,358.90
+BRK-B,Berkshire Hathaway,2025-01-04,355.40
+
+JPM,JPMorgan Chase,2025-01-02,168.75
+JPM,JPMorgan Chase,2025-01-03,170.20
+JPM,JPMorgan Chase,2025-01-04,167.95
+
+JNJ,Johnson & Johnson,2025-01-02,162.40
+JNJ,Johnson & Johnson,2025-01-03,163.10
+JNJ,Johnson & Johnson,2025-01-04,161.80
